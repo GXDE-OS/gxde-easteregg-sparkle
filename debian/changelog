@@ -1,0 +1,5 @@
+gxde-easteregg-sparkle (1.0.1) UNRELEASED; urgency=low
+
+  * fix: sometimes can't change wallpaper
+
+ -- shenmo <shenmo@spark-app.store>  Sun, 27 Oct 2024 14:28:46 +0800

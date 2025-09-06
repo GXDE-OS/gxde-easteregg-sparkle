@@ -1,0 +1,8 @@
+[Desktop Entry]
+Categories=Audio;AudioVideo;Qt;
+Comment=Change your wallpaper
+Exec=sparkle-mode
+Icon=sparkle-mode
+Name=Sparkle
+Name[zh_CN]=花火
+Type=Application

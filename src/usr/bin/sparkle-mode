@@ -1,0 +1,4 @@
+#!/bin/bash
+gsettings set com.deepin.wrap.gnome.desktop.background picture-uri "/usr/share/wallpapers/deepin/sparkle-hi3.png"
+notify-send "This wallpaper belones to miHoYo"
+gsettings set com.deepin.wrap.gnome.desktop.background picture-uri "file:///usr/share/wallpapers/deepin/sparkle-hi3.png"
